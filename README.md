@@ -567,10 +567,3 @@ Searching by EmployeeID is slow.
 - .NET / ADO.NET
 
 ---
-
-**Purpose:** SQL Server database optimization learning, practical implementation, and technical interview preparation.
-
-**Happy Learning! 🚀**
-
-
-Suggested GitHub repository name: SQL-Server-Database-Optimization-Interview-Preparation
